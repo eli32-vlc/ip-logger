@@ -1,0 +1,24 @@
+# Non-commercial license with Anthropic exclusion
+
+For owner-controlled material made available under this license, permission is granted to persons or entities other than the excluded parties described below to share, copy, redistribute, adapt, remix, transform, or build upon the material in any medium or format solely for non-commercial purposes.
+
+- Attribution: give appropriate credit, include this license, and indicate changes. Do not suggest endorsement by the copyright holder.
+- Non-commercial: commercial use requires a separate express commercial license from the copyright holder.
+
+This is a custom non-commercial license, not a modified Creative Commons license. Material previously made available under CC BY-NC 4.0 retains the rights granted under that license; third-party material retains its applicable terms.
+
+## Claude / Anthropic exclusion (prospective grants)
+
+For copyright and other rights that the copyright holder is entitled to license, the permissions granted by this license do not extend to Anthropic, PBC, its affiliates, persons or entities acting on their behalf, or Claude-branded services and agents acting through or for them. No new permission is granted to such excluded parties to access, reproduce, modify, distribute, sublicense, index, scrape, train or evaluate models on the work, or otherwise use it under this license. The copyright holder expressly reserves applicable text-and-data-mining rights against these excluded parties. Redistribution must retain this restriction for newly licensed owner-owned material.
+
+This restriction applies prospectively to rights the copyright holder may license. It does not revoke rights previously granted, alter a third-party license, or override mandatory legal exceptions. No commercial permissions are expanded.
+
+## Commercial License
+
+For commercial use of this software, non-excluded parties must obtain a commercial license; excluded parties receive no new commercial permission. Contact the repository maintainer through GitHub to discuss licensing terms and fees.
+
+## Source-available, not open source
+
+The terms deliberately exclude Anthropic and certain uses, so this is a custom source-available license rather than an Open Source Definition-compliant license.
+
+No licensee may directly or indirectly use Claude, Claude Code, or any Anthropic model, product, API, service or automated system to access, read, analyze, review, modify, generate modifications to, or otherwise process owner-controlled material covered by this license, even for the licensee's own independent purposes. No licensee may send, upload, submit, disclose, transmit or provide such material, excerpts or representations containing or revealing it to Anthropic, its affiliates, or any of their systems, directly or via another coding agent, model provider, API intermediary, proxy, cloud platform, tool or third-party service. These restrictions do not revoke previously granted rights or limit mandatory legal exceptions; third-party terms remain unchanged. Existing non-commercial restrictions continue to apply.
